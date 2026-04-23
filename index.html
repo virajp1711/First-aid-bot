@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Aid Care | Emergency Help Portal</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background: #f5f7fa;
+        }
+
+        .header {
+            background: #c0392b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .nav {
+            background: #2c3e50;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        .emergency {
+            color: red;
+            font-weight: bold;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>First Aid Care Portal</h1>
+        <p>Emergency Assistance & Life-Saving Guidelines</p>
+    </div>
+
+    <div class="nav">
+        <a href="#">Home</a>
+        <a href="#">First Aid Tips</a>
+        <a href="#">Emergency Numbers</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="container">
+
+        <div class="section">
+            <h2>Welcome</h2>
+            <p>This portal provides essential first aid guidance for emergencies. Follow the instructions carefully and
+                contact emergency services immediately if needed.</p>
+        </div>
+
+        <div class="section">
+            <h2>Common First Aid Situations</h2>
+
+            <div class="card">
+                <h3>🔥 Burns</h3>
+                <p>Cool the burn under running water for 10 minutes. Do not apply ice or ointment.</p>
+            </div>
+
+            <div class="card">
+                <h3>🩸 Bleeding</h3>
+                <p>Apply firm pressure using a clean cloth. Elevate the injured area if possible.</p>
+            </div>
+
+            <div class="card">
+                <h3>💔 Heart Attack</h3>
+                <p>Call emergency services immediately. Help the person sit and stay calm.</p>
+            </div>
+
+            <div class="card">
+                <h3>😵 Fainting</h3>
+                <p>Lay the person down and elevate legs. Ensure fresh air.</p>
+            </div>
+
+        </div>
+
+        <div class="section">
+            <h2>Emergency Numbers</h2>
+            <p class="emergency">🚑 Ambulance: 108</p>
+            <p class="emergency">🚓 Police: 100</p>
+            <p class="emergency">🔥 Fire: 101</p>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>© 2026 First Aid Care Portal | Stay Safe, Stay Prepared</p>
+    </div>
+
+    <!-- Dialogflow Chatbot -->
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+    <df-messenger intent="WELCOME" chat-title="First_Aid_Bot" agent-id="28c5ba34-6fda-4ca2-803c-5d7d3c46b3ad"
+        language-code="en"></df-messenger>
+
+</body>
+
+</html>
